@@ -4,9 +4,9 @@
 cask "codalus" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.5.0"
-  sha256 arm:   "8447e3d4ef5b711a5d164d4577bcfcc3cd1c81fddfc4ad367bc50ca49d1f6efb",
-         intel: "854e4f20cde5510175292f487d39c90197f414b67f414776d5a206a6112aa813"
+  version "1.5.1"
+  sha256 arm:   "20ec142e6e007bf2c23219b12fbd5cd9d7c955d53bbeb15f34c8250b079e338c",
+         intel: "e36fb5aa151161a37482e7d08bcb331543bdc5b23bba5435883fea52fc86d1e8"
 
   url "https://github.com/codalus-dev/codalus-ide/releases/download/v#{version}/codalus-#{version}-osx-#{arch}.app.zip",
       verified: "github.com/codalus-dev/codalus-ide/"
